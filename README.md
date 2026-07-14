@@ -2,6 +2,8 @@
 
 > 上传岗位 JD，AI 面试官实时追问，四维度专业评分 — 让你人生中最重要的那场对话，值得提前练习一万次。
 
+**[在线体验](https://hayhoi.github.io/ai-interview-simulator/)** | **[GitHub 仓库](https://github.com/HayHoi/ai-interview-simulator)**
+
 一个面向编码大赛的沉浸式 AI 面试模拟器 Web Demo（单页应用 SPA）。完整实现了五大视图的交互闭环：落地首页 → 岗位设置与 JD 解析 → 对话式模拟面试 → 多维评分报告 → 历史记录与进步追踪。
 
 ## 核心功能
