@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="沉浸式 AI 面试模拟器 — 上传 JD 即生成定制题库，AI 面试官实时追问，多维评分精准定位薄弱环节。">
+  <title>沉浸式 AI 面试模拟器</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS imports -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a href="#home" class="navbar-brand" aria-label="AI 面试模拟器首页">
+        <span class="img-wrap" data-label="AI">
+          <img src="image/logo.png"
+            alt="AI 面试模拟器 Logo" class="navbar-logo" width="40" height="40">
+        </span>
+        <span>AI 面试模拟器</span>
+      </a>
+
+      <!-- Mobile menu toggle (CSS-only checkbox hack) -->
+      <input type="checkbox" id="nav-toggle-checkbox" class="nav-toggle-checkbox" aria-hidden="true">
+      <label for="nav-toggle-checkbox" class="nav-toggle-label" aria-label="切换导航菜单">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="navbar-links" id="navbar-links" aria-label="主导航">
+        <a href="#home" class="nav-link active" data-route="home">首页</a>
+        <a href="#setup" class="nav-link" data-route="setup">岗位设置</a>
+        <a href="#interview" class="nav-link" data-route="interview">模拟面试</a>
+        <a href="#report" class="nav-link" data-route="report">评分报告</a>
+        <a href="#history" class="nav-link" data-route="history">历史记录</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================
+         VIEW 1: HOME
+         ============================================================ -->
+    <section id="view-home" class="view view-active" aria-label="首页">
+      <div class="container">
+
+        <!-- Hero -->
+        <div class="hero home-section">
+          <div class="hero-content">
+            <span class="hero-eyebrow">沉浸式 AI 面试模拟器</span>
+            <h1>沉浸式 AI 面试模拟器</h1>
+            <p class="hero-subtitle">你人生中最重要的那场对话，值得提前练习一万次</p>
+            <p class="hero-description">
+              基于真实岗位 JD，AI 面试官实时追问，模拟连环压力测试。逻辑、专业、自信、STAR
+              四维度专业评分，每一次模拟都被记录、被分析、被超越。
+            </p>
+            <div class="hero-actions">
+              <a href="#setup" class="btn btn-primary btn-lg">开始模拟面试</a>
+              <a href="#home-capabilities" class="btn btn-secondary btn-lg">了解功能</a>
+            </div>
+          </div>
+          <div class="hero-image float-animation">
+            <span class="img-wrap" data-label="AI 面试官" style="width:100%;display:block;border-radius:var(--radius-xl)">
+              <img src="image/aiInterviewer.png"
+                alt="AI 面试官肖像" style="width:100%;border-radius:var(--radius-xl)">
+            </span>
+          </div>
+        </div>
+
+        <!-- Capabilities -->
+        <section class="home-section" id="home-capabilities">
+          <h2 class="section-title">四大核心能力</h2>
+          <p class="section-subtitle">从 JD 解析到进步追踪，覆盖面试准备的每一个关键环节。</p>
+          <div class="capabilities-grid">
+
+            <article class="card card-hover capability-card">
+              <span class="img-wrap" data-label="JD 解析">
+                <img src="image/jdParse.png"
+                  alt="JD 智能解析图标" class="capability-icon" width="64" height="64">
+              </span>
+              <h3>JD 智能解析</h3>
+              <p>输入岗位 JD，AI 自动提取能力模型，生成定制化面试题库</p>
+            </article>
+
+            <article class="card card-hover capability-card">
+              <span class="img-wrap" data-label="对话式追问">
+                <img src="image/dialogue.png"
+                  alt="对话式追问图标" class="capability-icon" width="64" height="64">
+              </span>
+              <h3>对话式追问</h3>
+              <p>AI 面试官实时追问，模拟真实面试的连环压力测试</p>
+            </article>
+
+            <article class="card card-hover capability-card">
+              <span class="img-wrap" data-label="多维评分">
+                <img src="image/scoring.png"
+                  alt="多维评分图标" class="capability-icon" width="64" height="64">
+              </span>
+              <h3>多维评分</h3>
+              <p>逻辑、专业、自信、STAR 四维度专业评分，精准定位薄弱环节</p>
+            </article>
+
+            <article class="card card-hover capability-card">
+              <span class="img-wrap" data-label="进步追踪">
+                <img src="image/progress.png"
+                  alt="进步追踪图标" class="capability-icon" width="64" height="64">
+              </span>
+              <h3>进步追踪</h3>
+              <p>每次模拟都有记录，进步趋势可视化，薄弱维度一目了然</p>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Value Comparison -->
+        <section class="home-section">
+          <h2 class="section-title">传统方式 vs AI 模拟器</h2>
+          <p class="section-subtitle">把每一次试错从昂贵的真人模拟，变成随时可练的免费演练。</p>
+          <div class="comparison-table">
+            <div class="comparison-col comparison-col-traditional">
+              <div class="comparison-header">传统方式</div>
+              <ul class="comparison-list">
+                <li>真人模拟面试 500 元/次</li>
+                <li>需要预约时间</li>
+                <li>反馈主观不统一</li>
+                <li>通用题库无法定制</li>
+                <li>练完没有记录</li>
+              </ul>
+            </div>
+            <div class="comparison-col comparison-col-ai">
+              <div class="comparison-header">AI 模拟器</div>
+              <ul class="comparison-list">
+                <li>无限次免费模拟</li>
+                <li>随时打开随时练</li>
+                <li>AI 评分标准统一客观</li>
+                <li>上传 JD 即生成定制题库</li>
+                <li>每次模拟进步可视化</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Scenarios -->
+        <section class="home-section">
+          <h2 class="section-title">什么时候使用</h2>
+          <p class="section-subtitle">面试前的焦虑，交给 AI 来化解。</p>
+          <div class="scenarios-grid">
+
+            <article class="card card-hover scenario-card">
+              <span class="img-wrap" data-label="报告">
+                <img src="image/report.png"
+                  alt="收到面试通知后图标" class="scenario-icon" width="56" height="56">
+              </span>
+              <div>
+                <h4>收到面试通知后</h4>
+                <p>上传 JD，当晚模拟 3 轮，第二天从容上阵</p>
+              </div>
+            </article>
+
+            <article class="card card-hover scenario-card">
+              <span class="img-wrap" data-label="麦克风">
+                <img src="image/microphone.png"
+                  alt="睡前练习图标" class="scenario-icon" width="56" height="56">
+              </span>
+              <div>
+                <h4>每天睡前 15 分钟</h4>
+                <p>快速模拟一轮，保持面试状态</p>
+              </div>
+            </article>
+
+            <article class="card card-hover scenario-card">
+              <span class="img-wrap" data-label="评分">
+                <img src="image/scoring.png"
+                  alt="模拟结束后图标" class="scenario-icon" width="56" height="56">
+              </span>
+              <div>
+                <h4>模拟结束后</h4>
+                <p>查看 AI 评分报告，针对性改进</p>
+              </div>
+            </article>
+
+            <article class="card card-hover scenario-card">
+              <span class="img-wrap" data-label="进步">
+                <img src="image/progress.png"
+                  alt="求职焦虑时图标" class="scenario-icon" width="56" height="56">
+              </span>
+              <div>
+                <h4>求职焦虑时</h4>
+                <p>深夜练一轮，练完心里踏实</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+          <h2>准备好开始你的第一次模拟面试了吗？</h2>
+          <a href="#setup" class="btn btn-primary btn-lg">立即开始</a>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 2: SETUP
+         ============================================================ -->
+    <section id="view-setup" class="view" aria-label="岗位设置">
+      <div class="setup-container">
+
+        <div class="setup-header">
+          <h1 class="section-title">岗位设置</h1>
+          <p class="section-subtitle">选择预设模板或粘贴目标岗位 JD，AI 将自动解析能力关键词并生成定制面试题库。</p>
+        </div>
+
+        <!-- Template selector -->
+        <h3 class="form-label">选择预设岗位模板</h3>
+        <div class="template-grid" id="template-grid">
+
+          <div class="template-card" data-job-id="frontend" tabindex="0" role="button">
+            <span class="img-wrap" data-label="前端">
+              <img src="image/frontend.png"
+                alt="前端工程师模板图标" class="template-icon" width="56" height="56">
+            </span>
+            <h4>前端工程师</h4>
+          </div>
+
+          <div class="template-card" data-job-id="pm" tabindex="0" role="button">
+            <span class="img-wrap" data-label="产品">
+              <img src="image/pm.png"
+                alt="产品经理模板图标" class="template-icon" width="56" height="56">
+            </span>
+            <h4>产品经理</h4>
+          </div>
+
+          <div class="template-card" data-job-id="analyst" tabindex="0" role="button">
+            <span class="img-wrap" data-label="数据">
+              <img src="image/analyst.png"
+                alt="数据分析师模板图标" class="template-icon" width="56" height="56">
+            </span>
+            <h4>数据分析师</h4>
+          </div>
+
+        </div>
+
+        <!-- Form -->
+        <div class="form-group">
+          <label for="job-title-input" class="form-label">目标岗位名称</label>
+          <input type="text" id="job-title-input" class="input" placeholder="例如：高级前端工程师">
+        </div>
+
+        <div class="form-group">
+          <label for="jd-textarea" class="form-label">职位描述（JD）</label>
+          <textarea id="jd-textarea" class="textarea" rows="10"
+            placeholder="请粘贴目标岗位的职位描述（JD），或选择上方预设模板..."></textarea>
+        </div>
+
+        <button type="button" id="generate-btn" class="btn btn-primary btn-lg btn-block">
+          生成面试题库
+        </button>
+
+        <!-- Parse result -->
+        <div class="parse-result hidden" id="parse-result" aria-live="polite">
+
+          <!-- Loading state -->
+          <div class="loading-pulse" id="parse-loading">
+            AI 正在解析岗位需求...
+          </div>
+
+          <!-- Result state -->
+          <div id="parse-content" class="hidden">
+
+            <div class="parse-section">
+              <h3 class="form-label">能力关键词</h3>
+              <div class="keyword-tags" id="keyword-tags"></div>
+            </div>
+
+            <div class="parse-section">
+              <h3 class="form-label">面试题库预览</h3>
+              <div class="question-preview" id="question-preview"></div>
+            </div>
+
+            <a href="#interview" class="btn btn-accent btn-lg btn-block" id="start-interview-btn">
+              开始模拟面试
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 3: INTERVIEW
+         ============================================================ -->
+    <section id="view-interview" class="view interview-view" aria-label="模拟面试">
+      <div class="interview-layout">
+
+        <!-- Sidebar -->
+        <aside class="interview-sidebar" id="interview-sidebar">
+          <span class="img-wrap" data-label="AI 面试官" style="width:120px;height:120px;display:block;margin-inline:auto;border-radius:var(--radius-full)">
+            <img src="image/aiInterviewer.png"
+              alt="AI 面试官肖像" class="interviewer-avatar" width="120" height="120">
+          </span>
+          <div class="interviewer-name">AI 面试官</div>
+
+          <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span>面试进行中</span>
+          </div>
+
+          <div class="sidebar-meta">
+            <div class="meta-row">
+              <span class="meta-label">剩余时间</span>
+              <span class="meta-value">
+                <span class="timer-display" id="interview-timer">30:00</span>
+              </span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">面试岗位</span>
+              <span class="meta-value" id="interview-job-title">—</span>
+            </div>
+          </div>
+
+          <div class="sidebar-end-btn">
+            <button type="button" id="end-interview-btn" class="btn btn-secondary btn-block">
+              结束面试
+            </button>
+          </div>
+        </aside>
+
+        <!-- Chat area -->
+        <div class="chat-container">
+          <div class="chat-flow" id="chat-flow" aria-live="polite" aria-label="对话记录">
+            <!-- JS populates bubbles here -->
+          </div>
+
+          <div class="chat-input-area">
+            <textarea id="answer-input" class="textarea" rows="2"
+              placeholder="在此输入你的回答...（Enter 发送，Shift+Enter 换行）"></textarea>
+            <button type="button" id="send-btn" class="btn btn-primary">发送</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 4: REPORT
+         ============================================================ -->
+    <section id="view-report" class="view" aria-label="评分报告">
+      <div class="report-container">
+
+        <!-- Header -->
+        <div class="report-header">
+          <div class="report-title-block">
+            <h2>面试评分报告</h2>
+            <div class="report-meta">
+              <span id="report-job-title">产品经理</span>
+              <span> · </span>
+              <span id="report-date">2026-07-14</span>
+            </div>
+          </div>
+          <div class="report-actions">
+            <a href="#setup" class="btn btn-primary">再练一次</a>
+            <a href="#history" class="btn btn-secondary">查看历史记录</a>
+          </div>
+        </div>
+
+        <!-- Total score -->
+        <div class="score-header">
+          <div>
+            <span class="score-number pulse-score" id="total-score">8.2</span>
+            <span class="score-suffix">/10</span>
+          </div>
+          <div class="score-label">综合评分</div>
+        </div>
+
+        <!-- Radar chart -->
+        <div class="radar-section">
+          <div class="radar-canvas-wrap">
+            <canvas id="radar-chart" width="400" height="400"></canvas>
+          </div>
+          <div class="radar-legend" id="radar-legend">
+            <!-- JS will render legend items; static fallback below -->
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#0369A1"></span>
+              <span>逻辑表达</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#0EA5E9"></span>
+              <span>专业深度</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#16A34A"></span>
+              <span>沟通自信</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#F59E0B"></span>
+              <span>STAR 结构</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dimension details -->
+        <div class="dimensions-list">
+
+          <article class="dim-card" id="dim-logic" data-dimension="logic">
+            <header class="dim-header">
+              <div>
+                <strong>逻辑表达</strong>
+                <span class="dim-score">8.0</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </header>
+            <div class="dim-body">
+              <div class="dim-bar-row">
+                <div class="score-bar">
+                  <div class="score-bar-fill" style="width:80%;background-color:#0369A1"></div>
+                </div>
+              </div>
+              <p class="dim-comment">回答条理清晰，能够分点论述，逻辑推演能力较强。</p>
+              <p class="dim-suggestion">逻辑基本清晰，建议在回答时先亮明观点，再用「第一、第二、第三」结构化展开。</p>
+            </div>
+          </article>
+
+          <article class="dim-card" id="dim-professional" data-dimension="professional">
+            <header class="dim-header">
+              <div>
+                <strong>专业深度</strong>
+                <span class="dim-score">8.5</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </header>
+            <div class="dim-body">
+              <div class="dim-bar-row">
+                <div class="score-bar">
+                  <div class="score-bar-fill" style="width:85%;background-color:#0EA5E9"></div>
+                </div>
+              </div>
+              <p class="dim-comment">能结合实际经验深入分析业务细节，专业基础扎实。</p>
+              <p class="dim-suggestion">专业基础扎实，建议在回答中加入更多具体的项目数据和量化成果。</p>
+            </div>
+          </article>
+
+          <article class="dim-card" id="dim-confidence" data-dimension="confidence">
+            <header class="dim-header">
+              <div>
+                <strong>沟通自信</strong>
+                <span class="dim-score">8.0</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </header>
+            <div class="dim-body">
+              <div class="dim-bar-row">
+                <div class="score-bar">
+                  <div class="score-bar-fill" style="width:80%;background-color:#16A34A"></div>
+                </div>
+              </div>
+              <p class="dim-comment">表达坚定有力，语气从容，沟通感染力较好。</p>
+              <p class="dim-suggestion">表达较为自然，建议减少犹豫语气词，回答时保持眼神接触。</p>
+            </div>
+          </article>
+
+          <article class="dim-card" id="dim-star" data-dimension="star">
+            <header class="dim-header">
+              <div>
+                <strong>STAR 结构</strong>
+                <span class="dim-score">8.3</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </header>
+            <div class="dim-body">
+              <div class="dim-bar-row">
+                <div class="score-bar">
+                  <div class="score-bar-fill" style="width:83%;background-color:#F59E0B"></div>
+                </div>
+              </div>
+              <p class="dim-comment">情境、任务、行动、结果四要素基本完整。</p>
+              <p class="dim-suggestion">基本具备 STAR 意识，建议在「行动」环节更具体，在「结果」环节加入量化指标。</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Highlights & weaknesses -->
+        <div class="highlights-section">
+          <div class="card highlight-card highlight-card-highlights">
+            <h3>亮点</h3>
+            <ul id="highlights-list">
+              <li>产品思维清晰，能从用户视角拆解问题</li>
+              <li>案例分析深入，数据驱动意识强</li>
+              <li>表达从容，逻辑结构完整</li>
+            </ul>
+          </div>
+          <div class="card highlight-card highlight-card-weaknesses">
+            <h3>不足</h3>
+            <ul id="weaknesses-list">
+              <li>部分回答缺少量化指标支撑</li>
+              <li>STAR 的「结果」环节可更具体</li>
+              <li>追问时反应速度可进一步提升</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Excellent answer example -->
+        <div class="excellent-answer-card">
+          <h3>优秀回答示例</h3>
+          <p id="excellent-answer">【优秀回答示例 - 项目经验题】
+
+「在我上一段实习中（情境），我负责公司电商首页的性能优化（任务）。我通过 Lighthouse 分析发现主要瓶颈在于首屏加载时大量未优化的图片资源，于是我引入了懒加载方案，并配合 WebP 格式转换和 CDN 边缘缓存，将首屏加载从 4.2 秒降至 1.8 秒（行动）。最终页面跳出率下降了 23%，用户平均停留时长增加了 1.5 分钟，这个方案后来被推广到其他核心页面（结果）。」</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 5: HISTORY
+         ============================================================ -->
+    <section id="view-history" class="view" aria-label="历史记录">
+      <div class="history-container">
+
+        <div class="history-header">
+          <h1 class="section-title">历史记录与进步追踪</h1>
+          <p class="section-subtitle">每一次模拟都被记录，看见自己变强的轨迹。</p>
+        </div>
+
+        <!-- Trend chart -->
+        <div class="trend-section">
+          <h3 class="form-label">四维度评分趋势</h3>
+          <canvas id="trend-chart" width="900" height="300" style="width:100%;height:300px"></canvas>
+          <div class="trend-legend">
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#0369A1"></span>
+              <span>逻辑表达</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#0EA5E9"></span>
+              <span>专业深度</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#16A34A"></span>
+              <span>沟通自信</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background-color:#F59E0B"></span>
+              <span>STAR 结构</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Record list -->
+        <h3 class="form-label">模拟记录</h3>
+        <div class="history-list" id="history-list">
+
+          <article class="history-card" data-record-index="0">
+            <div class="history-card-header">
+              <div class="history-card-summary">
+                <span class="history-date">2026-07-12</span>
+                <span class="history-job">前端工程师</span>
+                <span class="history-score-badge badge">6.8</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </div>
+            <div class="history-card-detail">
+              <div class="history-card-detail-inner">
+                <div class="history-mini-dims">
+                  <div class="mini-dim"><span class="mini-dim-value">7.0</span><span>逻辑</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">6.0</span><span>专业</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">7.0</span><span>自信</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">7.2</span><span>STAR</span></div>
+                </div>
+                <h5>小结</h5>
+                <p>逻辑清晰但专业深度不足，STAR 法则运用待加强</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="history-card" data-record-index="1">
+            <div class="history-card-header">
+              <div class="history-card-summary">
+                <span class="history-date">2026-07-13</span>
+                <span class="history-job">前端工程师</span>
+                <span class="history-score-badge badge">7.5</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </div>
+            <div class="history-card-detail">
+              <div class="history-card-detail-inner">
+                <div class="history-mini-dims">
+                  <div class="mini-dim"><span class="mini-dim-value">7.5</span><span>逻辑</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">7.0</span><span>专业</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">8.0</span><span>自信</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">7.5</span><span>STAR</span></div>
+                </div>
+                <h5>小结</h5>
+                <p>相比上次有明显进步，自信度提升明显</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="history-card" data-record-index="2">
+            <div class="history-card-header">
+              <div class="history-card-summary">
+                <span class="history-date">2026-07-14</span>
+                <span class="history-job">产品经理</span>
+                <span class="history-score-badge badge">8.2</span>
+              </div>
+              <span class="dim-toggle-icon" aria-hidden="true"></span>
+            </div>
+            <div class="history-card-detail">
+              <div class="history-card-detail-inner">
+                <div class="history-mini-dims">
+                  <div class="mini-dim"><span class="mini-dim-value">8.0</span><span>逻辑</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">8.5</span><span>专业</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">8.0</span><span>自信</span></div>
+                  <div class="mini-dim"><span class="mini-dim-value">8.3</span><span>STAR</span></div>
+                </div>
+                <h5>小结</h5>
+                <p>产品思维出色，案例分析深入</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--space-4);align-items:center">
+        <div>
+          <strong style="color:var(--color-foreground)">AI 面试模拟器</strong>
+          <span> · 让每一次面试都有备而来</span>
+        </div>
+        <div>
+          <span>技术演示 Demo · HTML5 / CSS3 / Vanilla JS</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Foundation data (loaded first, exposes window.APP_DATA) -->
+  <script src="js/data.js"></script>
+
+  <!-- Image fallback handler (foundation utility, no app logic) -->
+  <script>
+    (function () {
+      "use strict";
+      document.addEventListener(
+        "error",
+        function (e) {
+          var t = e.target;
+          if (
+            t &&
+            t.tagName === "IMG" &&
+            typeof t.src === "string" &&
+            t.src.indexOf("text_to_image") > -1
+          ) {
+            var wrap = t.parentElement;
+            if (wrap && wrap.classList.contains("img-wrap")) {
+              wrap.classList.add("img-error");
+            }
+          }
+        },
+        true
+      );
+    })();
+  </script>
+
+  <!-- App logic scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/interview.js"></script>
+  <script src="js/report.js"></script>
+
+</body>
+</html>
